@@ -7,7 +7,7 @@ import {
   ListItem,
   Button,
 } from "@mui/material";
-import PhasePrompt from "./PhasePrompt";
+import PhasePrompt from "./Prompts/PreviewLadder/PhasePrompt";
 
 export default function ContentResult() {
   return (
@@ -35,7 +35,6 @@ export default function ContentResult() {
       <Box
         sx={{
           mt: 10,
-
           mb: 12,
           display: "flex",
           gap: "2rem",
